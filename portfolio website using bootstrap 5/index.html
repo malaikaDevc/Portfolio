@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/borden-foods.svg" type="image/x-icon">
+    <link rel="stylesheet" href="Style.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="main.js">
+    <style>
+        #navbar {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+
+
+        }
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+            text-decoration: none;
+            list-style: none;
+            scroll-behavior: smooth;
+
+        }
+
+        :root {
+            --text-color: #fff;
+            --bg-color: #1b1f24;
+            --second-bg-color: #22282f;
+            --main-color: #13bbff;
+            --other-color: #c3cad5;
+
+            --h1-font: 4.5rem;
+            --h2-font: 2.9rem;
+            --p-font: 1rem;
+        }
+
+        body {
+            color: var(--text-color);
+            background: var(--bg-color);
+
+        }
+
+        #navbar {
+            background-color: #1b1f24;
+        }
+
+        #navbar h2 {
+            font-size: 40px;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-weight: 700;
+            font-size: 32px;
+            cursor: pointer;
+        }
+
+        .navbar-brand span {
+            color: #13bbff;
+
+        }
+
+        .navbar-nav li a {
+            font-size: var(--p-font);
+            font-weight: 500;
+            color: var(--other-color);
+            margin-left: 40px;
+            transition: all .50s ease;
+            text-decoration: none;
+
+        }
+
+        .navbar-nav li a:hover {
+            color: var(--main-color);
+            text-shadow: 3px 3px 20px var(--main-color), -2px 1px 30px var(--text-color);
+        }
+
+        .h-btn {
+            width: 150px;
+            display: inline-block;
+            padding: 11px 26px;
+            background: transparent;
+            color: var(--main-color);
+            border: 2px solid var(--main-color);
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all .50s ease;
+            text-decoration: none;
+
+        }
+
+        .h-btn:hover {
+            background: var(--main-color);
+            color: var(--bg-color);
+            box-shadow: 0 0 20px var(--main-color);
+            transform: scale(1.1);
+
+        }
+
+        /*banner section start*/
+        #home h3 {
+            color: var(--text-color);
+        }
+
+        #home h1 {
+            color: var(--text-color);
+
+        }
+
+        #home h1 span {
+            color: var(--main-color);
+        }
+
+        #home p {
+            color: var(--other-color);
+        }
+
+        .home-row {
+            margin-top: 100px;
+        }
+
+        .social {
+            margin-bottom: 40px;
+        }
+
+        .social i {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            color: var(--main-color);
+            border-radius: 50%;
+
+            backdrop-filter: brightness(88%);
+            font-size: 20px;
+            margin-right: 17px;
+            box-shadow: 0 0 20px transparent;
+            cursor: pointer;
+            transition: all .50s ease;
+        }
+
+        .social i:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px var(--main-color);
+
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 11px 26px;
+            background: var(--main-color);
+            color: var(--bg-color);
+            border: 2px solid var(--main-color);
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all .50s ease;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--main-color);
+            box-shadow: 0 0 20px var(--main-color);
+        }
+
+        .btn2 {
+            background: transparent;
+            color: var(--main-color);
+            border: 2px solid var(--main-color);
+            margin-left: 15px;
+            transition: all .50s ease;
+        }
+
+        .btn2:hover {
+            background: var(--main-color);
+            color: var(--bg-color);
+        }
+
+        .column-1 {
+            margin-bottom: 70px;
+        }
+
+        .typewrite {
+            text-decoration: none;
+            color: #13bbff;
+            font-size: larger;
+        }
+
+        .type-write a {
+            color: #13bbff;
+            text-decoration: none;
+
+        }
+
+        /*banner section end*/
+        /*About me section start*/
+        #about {
+            margin-top: 50px;
+            background-color: #22282f;
+            padding-top: 100px;
+
+        }
+
+        #about h1 {
+            color: var(--text-color);
+            text-align: center;
+
+        }
+
+        #about h1 span {
+            color: var(--main-color);
+        }
+
+        .image {
+            width: 300px;
+            height: 300px;
+            border: 10px solid var(--main-color);
+            box-shadow: 0 0 20px var(--main-color);
+            border-radius: 50%;
+
+        }
+
+        .about-container {
+            margin-top: 50px;
+            padding-top: 50px;
+        }
+
+        .heading {
+            font-size: 40px;
+            font-weight: 700;
+        }
+
+        .heading span {
+            color: var(--main-color);
+
+        }
+
+        .exp {
+            font-weight: 600;
+            line-height: 40px;
+        }
+
+        .exp span {
+            color: #c3cad5;
+
+
+        }
+
+        /*About me section end*/
+        /*services section start*/
+        #services {
+            margin-top: 50px;
+            background-color: #1b1f24;
+            padding-top: 100px;
+
+        }
+
+        #services h1 {
+            color: var(--text-color);
+            text-align: center;
+
+        }
+
+        #services h1 span {
+            color: var(--main-color);
+        }
+
+        .services-1 {
+            width: 320px;
+            height: 300px;
+
+            margin-top: 10px;
+            padding-top: 20px;
+            text-align: center;
+
+            transition: all .50s ease;
+            cursor: pointer;
+        }
+
+        .services-1:hover {
+            transform: translateY(-20px);
+            box-shadow: 0 0 5px var(--main-color);
+            border: 2px solid var(--main-color);
+            border-radius: 10px;
+        }
+
+        .services-1 i {
+            color: #13bbff;
+            font-size: 60px;
+
+
+
+        }
+
+        .services-1 p {
+            color: var(--other-color);
+            font-weight: 300;
+            line-height: 28px;
+        }
+
+        .services-1 h3 {
+            padding-top: 10px;
+        }
+
+        /*services section end*/
+        /*skills section start*/
+        #skills {
+            margin-top: 50px;
+            background-color: #22282f;
+            padding-top: 100px;
+
+        }
+
+        #skills h1 {
+            color: var(--text-color);
+            text-align: center;
+
+        }
+
+        #skills h1 span {
+            color: var(--main-color);
+        }
+
+        #skills.skill-1 {
+            width: 400px;
+            border: 2px solid var(--main-color);
+        }
+
+        #skills.skill-2 {
+            width: 400px;
+            border: 2px solid var(--main-color);
+        }
+
+        #skills.skill-3 {
+            width: 400px;
+            border: 2px solid var(--main-color);
+        }
+
+        #skills.skill-4 {
+            width: 400px;
+            border: 2px solid var(--main-color);
+        }
+
+        .skill-name1 {
+            font-size: 30px;
+            font-weight: 600;
+            color: #4696d7;
+        }
+
+        .skill-name2 {
+            font-size: 30px;
+            font-weight: 600;
+            color: rgb(221, 96, 121);
+        }
+
+        .skill-name3 {
+            font-size: 30px;
+            font-weight: 600;
+            color: rgb(107, 160, 107);
+        }
+
+        .skill-name4 {
+            font-size: 30px;
+            font-weight: 600;
+            color: rgb(236, 236, 91);
+        }
+
+        /*skills section end*/
+        /*portfolio section start*/
+        #portfolio {
+            margin-top: 50px;
+            background-color: #1b1f24;
+            padding-top: 100px;
+
+        }
+
+        #portfolio h1 {
+            color: var(--text-color);
+            text-align: center;
+
+        }
+
+        #portfolio h1 span {
+            color: var(--main-color);
+        }
+
+        .services-2 {
+            width: 320px;
+
+            background-color: #22282f;
+            margin-top: 10px;
+            padding-top: 20px;
+            text-align: center;
+            border-radius: 10px;
+            transition: all .50s ease;
+            cursor: pointer;
+        }
+
+        .services-2:hover {
+            transform: translateY(-20px);
+            box-shadow: 0 0 5px var(--main-color);
+            border: 2px solid var(--main-color);
+            border-radius: 10px;
+        }
+
+        .services-2 img {
+            border-radius: 10px;
+        }
+
+        .services-2 p {
+            color: var(--other-color);
+            font-weight: 300;
+            line-height: 28px;
+        }
+
+        .services-1 h4 {
+            padding-top: 10px;
+        }
+
+        .services-1 {
+            background-color: #22282f;
+            border-radius: 20px;
+        }
+
+        /*portfolio section end*/
+        /*contact me section start*/
+        #contact {
+            margin-top: 50px;
+            background-color: #22282f;
+            padding-top: 100px;
+
+        }
+
+        #contact h1 {
+            color: var(--text-color);
+            text-align: center;
+
+        }
+
+        #contact h1 span {
+            color: var(--main-color);
+        }
+
+        .contact-form {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 4.2rem;
+
+        }
+
+        .contact-form form {
+            position: relative;
+            width: 600px;
+
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 20px;
+            border: 1px solid var(--main-color);
+            outline: none;
+            background: var(--bg-color);
+            color: var(--text-color);
+            margin-bottom: 20px;
+            border-radius: 8px;
+
+        }
+
+        form input::placeholder form textarea::placeholder {
+            color: var(--other-color);
+            font-size: 15px;
+        }
+
+        form .send-btn {
+            display: inline-block;
+            padding: 11px 26px;
+            background: var(--main-color);
+            color: var(--bg-color);
+            border: 2px solid var(--main-color);
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all .50s ease;
+            width: 50%;
+
+        }
+
+        form .send-btn:hover {
+            background: transparent;
+            color: var(--main-color);
+            box-shadow: 0 0 20px var(--main-color);
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 22px 16%;
+            background: var(--bg-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .copyright p {
+            font-size: 15px;
+            font-weight: 400;
+            color: var(--other-color);
+
+        }
+
+        .scroll-top i {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--main-color);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            color: var(--text-color);
+            font-size: 27px;
+        }
+
+        /*contact me section end*/
+    </style>
+    <!-- fontawesome link -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- remix icon link -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet" />
+
+
+    <!-- google font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800;900&family=Italianno&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Portfolio javascript.js">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <title>Foodies </title>
+
+</head>
+
+<body>
+
+
+
+    <!-- navbar section start -->
+
+    <section id="navbar">
+        <nav class="navbar navbar-expand-lg navigation-wrap ">
+            <div class="container ">
+                <h2 class="navbar-brand">Malaika <span>Arshad</span></h2>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars navbar-toggler-icon" style="color: black;"></i>
+                </button>
+                <div class="collapse navbar-collapse items" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="#home">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="#portfolio">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="#contact">Contact</a>
+                        </li>
+                    </ul>&nbsp;
+                    <div class="top-btnn">
+                        <a href="#" class="h-btn">Contact me</a>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+
+
+
+
+    <!-- navbar section end -->
+    <!-- banner section start -->
+    <section id="home">
+        <div class="container">
+            <div class="row justify-content-around home-row ">
+                <div class="col-lg-7 col-md-6 mb-lg-0 column-1">
+
+                    <h3>
+                        Hi There!
+                    </h3>
+                    <h1>I'm <span>Malaika Arshad</span></h1>
+
+                    <h2 class="type-write">And,
+                        <a href="" class="typewrite" data-period="2000"
+                            data-type='[ " I am Frontened Developer.", "I am Backend Developer.", "I Love Design.", "I Love to Develop." ]'>
+                            <span class="wrap"></span>
+                        </a>
+                    </h2>
+                    <p>Aspiring software engineer and web developer, passionate about crafting innovative solutions
+                        through code.</p>
+                    <div class="social">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                    <div class="main-btn">
+                        <a href="hireme.html" class="btn">Hire me</a>
+                        <a href="#" class="btn btn2">Download CV</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-6 mb-lg-0">
+                    <img src="images/undraw_proud_coder_re_exuy (1).svg" alt="" class="img-fluid">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- typograpy of the name javascript -->
+
+    <script>
+        //made by vipul mirajkar thevipulm.appspot.com
+        var TxtType = function (el, toRotate, period) {
+            this.toRotate = toRotate;
+            this.el = el;
+            this.loopNum = 0;
+            this.period = parseInt(period, 10) || 2000;
+            this.txt = '';
+            this.tick();
+            this.isDeleting = false;
+        };
+
+        TxtType.prototype.tick = function () {
+            var i = this.loopNum % this.toRotate.length;
+            var fullTxt = this.toRotate[i];
+
+            if (this.isDeleting) {
+                this.txt = fullTxt.substring(0, this.txt.length - 1);
+            } else {
+                this.txt = fullTxt.substring(0, this.txt.length + 1);
+            }
+
+            this.el.innerHTML = '<span class="wrap">' + this.txt + '</span>';
+
+            var that = this;
+            var delta = 200 - Math.random() * 100;
+
+            if (this.isDeleting) { delta /= 2; }
+
+            if (!this.isDeleting && this.txt === fullTxt) {
+                delta = this.period;
+                this.isDeleting = true;
+            } else if (this.isDeleting && this.txt === '') {
+                this.isDeleting = false;
+                this.loopNum++;
+                delta = 500;
+            }
+
+            setTimeout(function () {
+                that.tick();
+            }, delta);
+        };
+
+        window.onload = function () {
+            var elements = document.getElementsByClassName('typewrite');
+            for (var i = 0; i < elements.length; i++) {
+                var toRotate = elements[i].getAttribute('data-type');
+                var period = elements[i].getAttribute('data-period');
+                if (toRotate) {
+                    new TxtType(elements[i], JSON.parse(toRotate), period);
+                }
+            }
+            // INJECT CSS
+            var css = document.createElement("style");
+            css.type = "text/css";
+            css.innerHTML = ".typewrite > .wrap { border-right: 0.08em solid #fff}";
+            document.body.appendChild(css);
+        };
+    </script>
+    <!-- banner section end -->
+
+
+    <!-- About section start -->
+    <section id="about">
+        <h1>About <span>Me</span></h1>
+        <div class="container about-container">
+            <div class="row justify-content-around">
+                <div class="col-lg-6 col-md-6 mb-lg-0 mb-4  image">
+                    <img src="images/malaika.png-removebg-preview.png" alt="" width="280px" height="300px">
+
+                </div>
+                <div class="col-lg-6 col-md-6 mb-lg-0 mb-4">
+                    <h2 class="heading">I am Web <span>Developer</span> <br>& Web Designer</h2>
+                    <p class="exp">
+                        Experience: <span>1 Year</span>
+                    </p>
+                    <p class="exp">
+                        Speciality: <span>Frontened Web Developer, Web Designer</span>
+                    </p>
+                    <p class="exp">
+                        Address: <span>Arif Town, Sadiq Abad</span>
+                    </p>
+                    <p class="exp">
+                        Email: <span>malaikaarshada0309@gmail.com</span>
+                    </p>
+                    <p class="exp">
+                        Phone: <span>03093442247</span>
+                    </p>
+                    <p class="exp">
+                        Freelance: <span>Available</span>
+                    </p>
+                    <div class="main-btn">
+                        <a href="#" class="btn">View All Projects</a>
+
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About section end -->
+
+
+    <!-- services section start -->
+    <section id="services" class="mb-4">
+        <h1>My <span>Services</span></h1>
+        <div class="container ml-4 pb-4">
+            <div class="row justify-content-around pb-5">
+                <div class="col-lg-4  col-md-6 mb-lg-0 services-1 mt-4">
+                    <i class="fa-solid fa-database icon"></i>
+
+                    <h3 style="padding-top: 40px;">Frontened Developer</h3>
+                    <p> I specialize in Frontend development, shaping user interfaces with precision and creativity to
+                        deliver captivating and seamless digital experiences.</p>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-lg-0 services-1 mt-4">
+
+                    <i class="ri-brush-line icon"></i>
+
+                    <h3>UI/UX Design</h3>
+                    <p> I meticulously blend user-centric design and intuitive interfaces, crafting digital experiences
+                        that seamlessly marry aesthetics with functionality.</p>
+                </div>
+                <div class="col-lg-4 col-md-12 mb-lg-0 services-1 mt-4">
+                    <i class="ri-code-box-line icon"></i>
+
+                    <h3>Developer</h3>
+                    <p>Passionate developer crafting seamless digital experiences. Explore my innovative portfolio.
+                        Let's connect for exciting collaborations.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- services section end -->
+    <!-- skills section start -->
+    <section class="skills pb-5" id="skills">
+        <h1>My <span>Skills</span></h1>
+        <div class="container pb-5">
+            <div class="row justify-content-center">
+                <!-- skill 1 -->
+                <div class="col-lg-8 skill-1 mb-4">
+                    <h3 class="skill-name1"><i class="fa-brands fa-html5" style="color: #4696d7;"></i>&nbsp;HTML5</h3>
+                    <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75"
+                        aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 90%"></div>
+                    </div>
+                </div>
+                <br>
+                <!-- skill 2 -->
+                <div class="col-lg-8 skill-2 mb-4 ">
+                    <h3 class="skill-name2"><i class="fa-brands fa-css3-alt"
+                            style="color: rgb(221, 96, 121);"></i></i>&nbsp;CSS-3</h3>
+                    <div class="progress  progress-bar-success" role="progressbar" aria-label="Animated striped example"
+                        aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar bg-danger progress-bar-striped progress-bar-animated"
+                            style="width: 80%"></div>
+                    </div>
+                </div>
+                <br>
+                <!-- skill-3 -->
+                <div class="col-lg-8 skill-3 mb-4">
+                    <h3 class="skill-name3"><i class="fa-brands fa-js"
+                            style="color: rgb(107, 160, 107)"></i>&nbsp;javascript</h3>
+                    <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75"
+                        aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar bg-success progress-bar-striped progress-bar-animated"
+                            style="width: 60%"></div>
+                    </div>
+                </div>
+                <br>
+                <!-- skill-4 -->
+                <div class="col-lg-8 skill-4 mb-4">
+                    <h3 class="skill-name4"><i class="fa-brands fa-bootstrap"
+                            style="color: rgb(236, 236, 91)"></i>&nbsp;Bootstrap-5</h3>
+                    <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75"
+                        aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar bg-warning progress-bar-striped progress-bar-animated"
+                            style="width: 75%"></div>
+                    </div>
+                </div>
+                <br>
+
+
+            </div>
+
+        </div>
+
+        </div>
+    </section>
+    <!-- skills section end -->
+
+    <!-- portfoio section start -->
+    <section id="portfolio">
+        <h1>My <span>Portfolio</span></h1>
+        <div class="container ml-4">
+            <div class="row justify-content-around">
+                <div class="col-lg-4  col-md-6 mb-lg-0 services-2 mt-4 mb-4">
+                    <img src="images/modern-lamp-illuminates-dark-home-office-space-generated-by-ai.jpg" alt=""
+                        width="300px" height="300px " class="img-fluid">
+                    <h4>Digital Marketing Agency</h4>
+                    <p>Digital agency crafting innovative experiences. Elevate your brand with our creative solutions.
+                        Explore success together!</p>
+                    <div class="main-btn">
+                        <a href="file:///E:/websites/bootstrap2website/index.html
+" class="btn" target="_blank">Live Preview</a>
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-lg-0 services-2 mt-4 mb-4">
+                    <img src="images/workplace-late-night-night-work-concept.jpg" alt="" width="300px" height="250px "
+                        class="img-fluid">
+                    <h4>Resturant Website</h4>
+                    <p>Savor diverse flavors, explore our carefully crafted menu, and elevate your dining experience
+                        with us on a taste adventure.</p>
+                    <div class="main-btn">
+                        <a href="file:///E:/websites/food website responsive using bootstrap/index.html" class="btn"
+                            target="_blank">Live
+                            Preview</a>
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12 mb-lg-0 services-2 mt-4 mb-4">
+                    <img src="images/workplace-office-with-laptop-coffee-dark-room-night.jpg" alt="" width="280px"
+                        height="300px " class="img-fluid">
+                    <h4>School Website</h4>
+                    <p>Discover academic excellence in a supportive environment. Our modern facilities foster holistic
+                        development for a successful future.</p>
+                    <div class="main-btn">
+                        <a href="file:///E:/websites/education website bootstrap/index.html" class="btn"
+                            target="_blank">Live
+                            Preview</a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- portfolio section end -->
+
+    <!-- contact me section start -->
+    <section class="contact" id="contact">
+        <div class="center-text">
+            <h1>Contact <span>Me</span></h1>
+
+        </div>
+        <div class="contact-form">
+            <form action="">
+                <input type="text" placeholder="Your Name..." required>
+                <input type="email" name="" id="" placeholder="Email Address" required>
+                <textarea name="" id="" cols="30" rows="10" placeholder="Write Message here..." required></textarea>
+                <input type="submit" value="send message" class="send-btn">
+            </form>
+        </div>
+
+    </section>
+    <!-- contact me section end -->
+    <!-- footer section start -->
+    <div class="footer">
+        <div class="copyright">
+            <p>2023 Malaika Arshad, All Rights Reserved.</p>
+        </div>
+        <a href="#home" class="scroll-top">
+            <i class="ri-arrow-up-s-line"></i>
+        </a>
+    </div>
+    <!-- footer section end -->
+
+    <script>
+        //counter design
+        document.addEventListener("DOMContentLoaded", () => {
+            function counter(id, start, end, duration) {
+                let obj = document.getElementById(id),
+                    curren = start,
+                    range = end - start,
+                    increment = end > start ? 1 : -1,
+                    step = Math.abs(Math.floor(duration / range)),
+                    timer = setInterval(() => {
+                        current += increment;
+                        obj.textContent = current;
+                        if (current == end) {
+                            clearInterval(timer);
+
+                        }
+                    }, step);
+            }
+            counter("count1", 0, 1287, 3000);
+            counter("count2", 100, 5786, 2500);
+            counter("count3", 0, 1440, 3000);
+            counter("count", 0, 7110, 3000);
+
+        });
+        //active navbar
+        let nav = document.querySelector(".navigation-wrap");
+        window.onscroll = function () {
+            if (document.documentElement.scrollTop > 20) {
+                nav.classList.add("scroll-on");
+
+            }
+            else {
+                nav.classList.remove("scroll-on");
+            }
+        }
+        //nav hide
+        let navBar = document.querySelectorAll('.nav-link');
+        let navCollapse = document.querySelector('.navbar-collapse.collapse')
+        navBar.forEach(function (a) {
+            a.addEventListener("click", function () {
+                navCollapse.classList.remove("show");
+            })
+        })
+    </script>
+
+
+
+    <script src="js/bootstrap.bundle.min.js">
+    </script>
+    </script>
+</body>
+
+</html>
